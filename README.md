@@ -2,7 +2,7 @@
 
 My name is Abhishek Saikia. 
 
-I like backend and infra. 
+I like backend, distributed systems and databases. 
 
 I love tinkering with the internals of systems and reimplementing them through system thinking and reverse engineering.
 
