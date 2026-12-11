@@ -6,7 +6,7 @@ Backend & platform engineer working in Go and cloud infrastructure. I lead cloud
 
 ### Featured
 
-- **[cloud-onboarding](https://github.com/atomityhq/cloud-onboarding)** (Atomity): Designed and led the read-only onboarding flow that connects customers' AWS and Azure accounts (more providers coming) through Terraform, CloudFormation and Bicep/ARM. Ships as versioned, checksummed releases with build-provenance attestations.
+- **[cloud-onboarding](https://github.com/atomityhq/cloud-onboarding)** (Atomity): Designed and led the customer onboarding flow that connects customers' AWS and Azure accounts (more providers coming) through Terraform, CloudFormation and Bicep/ARM. Ships as versioned, checksummed releases with build-provenance attestations.
 - **[Craw](https://github.com/KingrogKDR/Craw)**: A web crawler built from the ground up: producer-consumer pipeline, Redis-backed task queue with SQS-style visibility timeouts, per-domain rate limiting, multi-layer deduplication.
 
 ### Open source
